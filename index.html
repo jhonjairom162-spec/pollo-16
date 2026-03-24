@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pollo Jackpot</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: radial-gradient(circle, #1a0000, #000);
+        color: #fff;
+        text-align: center;
+    }
+
+    header {
+        padding: 30px;
+        background: #8b0000;
+        box-shadow: 0 0 20px red;
+    }
+
+    header h1 {
+        font-size: 40px;
+        color: gold;
+    }
+
+    .slot {
+        margin: 50px auto;
+        padding: 40px;
+        width: 300px;
+        border: 5px solid gold;
+        border-radius: 20px;
+        background: black;
+        font-size: 25px;
+        box-shadow: 0 0 20px gold;
+    }
+
+    button {
+        background: gold;
+        color: black;
+        border: none;
+        padding: 15px 25px;
+        font-size: 18px;
+        border-radius: 10px;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background: orange;
+    }
+
+    .resultado {
+        margin-top: 20px;
+        font-size: 20px;
+        color: #00ffcc;
+    }
+
+    footer {
+        margin-top: 40px;
+        padding: 20px;
+        background: #111;
+        color: #aaa;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🎰 Pollo Jackpot 🍗</h1>
+    <p>¡Gira y gana tu combo!</p>
+</header>
+
+<div class="slot" id="slot">
+    🍗 ???
+</div>
+
+<button onclick="girar()">🎲 GIRAR</button>
+
+<div class="resultado" id="resultado"></div>
+
+<footer>
+    <p>© 2026 Pollo Jackpot</p>
+</footer>
+
+<script>
+function girar() {
+    let combos = [
+        "Combo Clásico - $14.000",
+        "Combo Picante - $18.000",
+        "Mega Familiar - $35.000",
+        "Alitas Hot - $17.000",
+        "Combo Deluxe - $22.000"
+    ];
+
+    let premio = combos[Math.floor(Math.random() * combos.length)];
+
+    document.getElementById("slot").innerHTML = "🍗 " + premio;
+    document.getElementById("resultado").innerHTML = "🎉 ¡Ganaste este combo!";
+}
+</script>
+
+</body>
+</html>
